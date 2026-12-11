@@ -112,6 +112,8 @@ sudo apt install -y podman podman-compose
 ###
 
 curl -fsS https://dl.brave.com/install.sh | sh
+# ou o Brave Origin
+# curl -fsS https://dl.brave.com/install.sh | FLAVOR=origin sh
 
 ###
 # private keys and git
