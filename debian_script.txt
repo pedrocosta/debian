@@ -80,6 +80,8 @@ curl -fsSL https://install.determinate.systems/nix | sh -s -- install
 # install and run fortune and neo-cowsay
 nix profile add nixpkgs#neo-cowsay nixpkgs#fortune
 fortune | cowthink
+# install nix software center
+nix profile add github:snowfallorg/nix-software-center
 
 ###
 # Create upgrade script
@@ -113,7 +115,7 @@ sudo apt install -y podman podman-compose
 
 curl -fsS https://dl.brave.com/install.sh | sh
 # ou o Brave Origin
-# curl -fsS https://dl.brave.com/install.sh | FLAVOR=origin sh
+curl -fsS https://dl.brave.com/install.sh | FLAVOR=origin sh
 
 ###
 # private keys and git
